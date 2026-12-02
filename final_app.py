@@ -182,7 +182,7 @@ elif page == "Food Inventory":
         category = col2.selectbox(
             "Category",
             ["Vegetables", "Fruits", "Dairy", "Grains", "Protein",
-             "Bakery", "Canned food", "Other"]
+             "Bakery", "Canned food","Drink", "Other"]
         )
         col3, col4, col5 = st.columns(3)
         quantity = col3.number_input("Quantity", min_value=0.01, value=1.0, step=0.5)
